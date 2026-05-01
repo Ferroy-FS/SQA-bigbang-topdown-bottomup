@@ -1,0 +1,4 @@
+UserAuth.class
+BookCatalog.class
+BorrowingService.class
+ReturnService.class

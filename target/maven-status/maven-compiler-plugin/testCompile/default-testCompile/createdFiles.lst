@@ -1,0 +1,7 @@
+BigBangIntegrationTest.class
+BottomUpIntegrationTest$ReturnServiceDriver.class
+TopDownIntegrationTest.class
+BottomUpIntegrationTest.class
+TopDownIntegrationTest$BorrowingServiceStub.class
+TopDownIntegrationTest$BookCatalogStub.class
+BottomUpIntegrationTest$BorrowingServiceDriver.class

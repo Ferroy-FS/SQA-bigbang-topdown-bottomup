@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TopDownIntegrationTest" time="0.001" tests="10" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Work\Kuliah\SEMESTER 4\Artificial Intelligence\PerpustakaanTest\PerpustakaanTest\target\test-classes;C:\Work\Kuliah\SEMESTER 4\Artificial Intelligence\PerpustakaanTest\PerpustakaanTest\target\classes;C:\Users\LEGION\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\LEGION\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Azul Systems, Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="http://www.azul.com/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Work\Kuliah\Software Kuliah\NetBeans\Apache NetBeans\jdk\bin"/>
+    <property name="sun.java.command" value="C:\Users\LEGION\AppData\Local\Temp\surefire5548522031998514327\surefirebooter-20260501080516922_3.jar C:\Users\LEGION\AppData\Local\Temp\surefire5548522031998514327 2026-05-01T08-05-16_756-jvmRun1 surefire-20260501080516922_1tmp surefire_0-20260501080516922_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Work\Kuliah\SEMESTER 4\Artificial Intelligence\PerpustakaanTest\PerpustakaanTest\target\test-classes;C:\Work\Kuliah\SEMESTER 4\Artificial Intelligence\PerpustakaanTest\PerpustakaanTest\target\classes;C:\Users\LEGION\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\LEGION\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\LEGION"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Work\Kuliah\Software Kuliah\NetBeans\Apache NetBeans\jdk"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Work\Kuliah\SEMESTER 4\Artificial Intelligence\PerpustakaanTest\PerpustakaanTest"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\LEGION\AppData\Local\Temp\surefire5548522031998514327\surefirebooter-20260501080516922_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.1+9"/>
+    <property name="user.name" value="LEGION"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Zulu24.30+11-CA"/>
+    <property name="maven.ext.class.path" value="C:\Work\Kuliah\Software Kuliah\NetBeans\Apache NetBeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\LEGION\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="http://www.azul.com/support/"/>
+    <property name="java.io.tmpdir" value="C:\Users\LEGION\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.1"/>
+    <property name="user.dir" value="C:\Work\Kuliah\SEMESTER 4\Artificial Intelligence\PerpustakaanTest\PerpustakaanTest"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Work\Kuliah\Software Kuliah\NetBeans\Apache NetBeans\jdk\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python314\Scripts\;C:\Python314\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\PostgreSQL\16\bin;&quot;C;\php&quot;;C:\ProgramData\ComposerSetup\bin;C:\Users\LEGION\.config\herd-lite\bin\php8.4;C:\php;;C:\Program Files\Docker\Docker\resources\bin;C:\Users\LEGION\.config\herd-lite\bin;C:\Users\LEGION\AppData\Local\Microsoft\WindowsApps;C:\Users\LEGION\AppData\Local\GitHubDesktop\bin;G:\Work\Kuliah\Software Kuliah\Microsoft VS Code\bin;C:\Users\LEGION\AppData\Local\Python\bin;G:\src\flutter\bin;C:\Users\LEGION\AppData\Local\Programs\Windsurf\bin;C:\Users\LEGION\AppData\Roaming\npm;C:\Users\LEGION\AppData\Roaming\Composer\vendor\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Azul Systems, Inc."/>
+    <property name="java.vm.version" value="24.0.1+9"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="tahap2_LoginLaluCekKatalog_BukuTersedia" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap3_PeminjamanBerhasil_DenganCatalogNyata" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap3_PeminjamanGagal_DenganStubCatalog" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap1_Logout" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap2_StokBerkurangSetelahPinjam" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap1_LoginGagal" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap2_CekKatalog_BukuTidakTersedia" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap4_PengembalianGagal_TidakAdaPeminjaman" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap4_AliranPenuh_SemuaModulNyata" classname="TopDownIntegrationTest" time="0.0"/>
+  <testcase name="tahap1_LoginBerhasil" classname="TopDownIntegrationTest" time="0.0"/>
+</testsuite>
